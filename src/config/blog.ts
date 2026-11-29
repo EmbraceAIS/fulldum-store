@@ -5,12 +5,25 @@ export type BlogPost = {
   description: string;
   published: string; // YYYY-MM-DD
   ogImage: string; // site path under public/
+  /** Only when the image is not the standard 1200×630 card. */
+  ogImageSize?: { width: number; height: number };
   kicker: string;
   /** Product the end-of-post button points to. */
   product: { slug: string; label: string };
 };
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "how-to-make-filter-coffee-at-home",
+    title: "How to Make South Indian Filter Coffee at Home (and Why You Can't Rush the Drip)",
+    description:
+      "Filter coffee at home, step by step: the coffee-chicory blend, how much powder, the 15–20 minute drip, the milk ratio, the froth, and what to fix when it tastes weak or bitter.",
+    published: "2026-11-29",
+    ogImage: "/mockups/slow-pour/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Desi kitchen",
+    product: { slug: "slow-pour", label: "See Slow Pour" },
+  },
   {
     slug: "what-can-you-bring-to-india-duty-free",
     title: "Flying Home From the Gulf? What You Can Bring to India Duty-Free in 2026",
