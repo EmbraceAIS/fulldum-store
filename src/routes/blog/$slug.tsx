@@ -6,6 +6,7 @@ import { pageHead } from "@/lib/seo";
 import * as concertOutfits from "@/content/blog/what-to-wear-to-a-concert-in-india";
 import * as biryaniComa from "@/content/blog/why-biryani-makes-you-sleepy";
 import * as dutyFree from "@/content/blog/what-can-you-bring-to-india-duty-free";
+import * as filterCoffee from "@/content/blog/how-to-make-filter-coffee-at-home";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -14,6 +15,7 @@ const CONTENT: Record<string, PostModule> = {
   "what-to-wear-to-a-concert-in-india": concertOutfits,
   "why-biryani-makes-you-sleepy": biryaniComa,
   "what-can-you-bring-to-india-duty-free": dutyFree,
+  "how-to-make-filter-coffee-at-home": filterCoffee,
 };
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -26,7 +28,7 @@ export const Route = createFileRoute("/blog/$slug")({
     if (!loaderData) return { meta: [{ title: "Not found — FullDum" }, { name: "robots", content: "noindex" }] };
     const p = loaderData.post;
     const faq = CONTENT[params.slug]?.faq ?? [];
-    const base = pageHead({ title: `${p.title} — FullDum`, description: p.description, path: `/blog/${p.slug}`, type: "article", image: p.ogImage });
+    const base = pageHead({ title: `${p.title} — FullDum`, description: p.description, path: `/blog/${p.slug}`, type: "article", image: p.ogImage, imageWidth: p.ogImageSize?.width, imageHeight: p.ogImageSize?.height });
     const scripts = [
       {
         type: "application/ld+json",

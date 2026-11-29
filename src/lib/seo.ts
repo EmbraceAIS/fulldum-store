@@ -1,6 +1,6 @@
 import { siteUrl } from "@/config/site";
 
-export function pageHead(opts: { title: string; description: string; path: string; type?: string; image?: string }) {
+export function pageHead(opts: { title: string; description: string; path: string; type?: string; image?: string; imageWidth?: number; imageHeight?: number }) {
   const image = siteUrl(opts.image ?? "/og-home.png");
   const url = siteUrl(opts.path);
   return {
@@ -12,8 +12,8 @@ export function pageHead(opts: { title: string; description: string; path: strin
       { property: "og:type", content: opts.type ?? "website" },
       { property: "og:url", content: url },
       { property: "og:image", content: image },
-      { property: "og:image:width", content: "1200" },
-      { property: "og:image:height", content: "630" },
+      { property: "og:image:width", content: String(opts.imageWidth ?? 1200) },
+      { property: "og:image:height", content: String(opts.imageHeight ?? 630) },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: opts.title },
       { name: "twitter:description", content: opts.description },
