@@ -7,6 +7,7 @@ import * as concertOutfits from "@/content/blog/what-to-wear-to-a-concert-in-ind
 import * as biryaniComa from "@/content/blog/why-biryani-makes-you-sleepy";
 import * as dutyFree from "@/content/blog/what-can-you-bring-to-india-duty-free";
 import * as filterCoffee from "@/content/blog/how-to-make-filter-coffee-at-home";
+import * as dumMeaning from "@/content/blog/what-does-dum-mean-in-dum-biryani";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -16,6 +17,7 @@ const CONTENT: Record<string, PostModule> = {
   "why-biryani-makes-you-sleepy": biryaniComa,
   "what-can-you-bring-to-india-duty-free": dutyFree,
   "how-to-make-filter-coffee-at-home": filterCoffee,
+  "what-does-dum-mean-in-dum-biryani": dumMeaning,
 };
 
 export const Route = createFileRoute("/blog/$slug")({

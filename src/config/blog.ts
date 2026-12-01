@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "what-does-dum-mean-in-dum-biryani",
+    title: "What Does 'Dum' Mean in Dum Biryani? (And Why You Never Open the Lid)",
+    description:
+      "Dum means slow cooking in a sealed pot. Where dum pukht comes from, how the dough seal and low flame work, how long biryani stays on dum, and why opening the lid ruins it.",
+    published: "2026-12-01",
+    ogImage: "/mockups/on-dum/tee.jpg",
+    ogImageSize: { width: 864, height: 1152 },
+    kicker: "Desi kitchen",
+    product: { slug: "on-dum", label: "See On Dum" },
+  },
+  {
     slug: "how-to-make-filter-coffee-at-home",
     title: "How to Make South Indian Filter Coffee at Home (and Why You Can't Rush the Drip)",
     description:
