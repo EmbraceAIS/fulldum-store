@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "arabic-coffee-gahwa-etiquette-guide",
+    title: "Gahwa, Explained: A Desi's Guide to Arabic Coffee Etiquette in the Gulf",
+    description:
+      "First cup of gahwa at a Gulf office or majlis? What Arabic coffee is, the dallah and finjan, why the cup is only a quarter full, and how to shake it to say 'enough'.",
+    published: "2026-12-03",
+    ogImage: "/mockups/dallah-qahwa/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Gulf life",
+    product: { slug: "dallah-qahwa", label: "See Coffee Brings Us Together" },
+  },
+  {
     slug: "what-does-dum-mean-in-dum-biryani",
     title: "What Does 'Dum' Mean in Dum Biryani? (And Why You Never Open the Lid)",
     description:
