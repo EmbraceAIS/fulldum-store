@@ -14,6 +14,16 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "how-to-eat-on-a-banana-leaf",
+    title: "How to Eat on a Banana Leaf (and Which Way to Fold It When You're Done)",
+    description:
+      "First wedding feast or sadya? Which way the banana leaf faces, what goes where, the order to eat in, how to refuse a refill, and the great fold-towards-or-away debate.",
+    published: "2026-12-05",
+    ogImage: "/blog/og/how-to-eat-on-a-banana-leaf.png",
+    kicker: "Desi life",
+    product: { slug: "ammas-plate", label: "See Amma's Plate" },
+  },
+  {
     slug: "arabic-coffee-gahwa-etiquette-guide",
     title: "Gahwa, Explained: A Desi's Guide to Arabic Coffee Etiquette in the Gulf",
     description:
