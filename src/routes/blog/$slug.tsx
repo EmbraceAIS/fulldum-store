@@ -10,6 +10,7 @@ import * as filterCoffee from "@/content/blog/how-to-make-filter-coffee-at-home"
 import * as dumMeaning from "@/content/blog/what-does-dum-mean-in-dum-biryani";
 import * as gahwa from "@/content/blog/arabic-coffee-gahwa-etiquette-guide";
 import * as bananaLeaf from "@/content/blog/how-to-eat-on-a-banana-leaf";
+import * as chaiVsCoffee from "@/content/blog/chai-vs-coffee-caffeine-how-to-cut-back";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -22,6 +23,7 @@ const CONTENT: Record<string, PostModule> = {
   "what-does-dum-mean-in-dum-biryani": dumMeaning,
   "arabic-coffee-gahwa-etiquette-guide": gahwa,
   "how-to-eat-on-a-banana-leaf": bananaLeaf,
+  "chai-vs-coffee-caffeine-how-to-cut-back": chaiVsCoffee,
 };
 
 export const Route = createFileRoute("/blog/$slug")({

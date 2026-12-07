@@ -14,6 +14,16 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "chai-vs-coffee-caffeine-how-to-cut-back",
+    title: "Chai vs Filter Coffee: How Much Caffeine Is in Your Cup (and How to Cut Back Without the Headache)",
+    description:
+      "Chai or filter coffee, which has more caffeine? Sourced numbers per cup, the 400 mg daily limit, why skipping your cup gives you a headache, and a slow desi way to cut back.",
+    published: "2026-12-07",
+    ogImage: "/blog/og/chai-vs-coffee-caffeine-how-to-cut-back.png",
+    kicker: "Desi kitchen",
+    product: { slug: "caffeine-reset", label: "See Caffeine Reset" },
+  },
+  {
     slug: "how-to-eat-on-a-banana-leaf",
     title: "How to Eat on a Banana Leaf (and Which Way to Fold It When You're Done)",
     description:
