@@ -11,6 +11,7 @@ import * as dumMeaning from "@/content/blog/what-does-dum-mean-in-dum-biryani";
 import * as gahwa from "@/content/blog/arabic-coffee-gahwa-etiquette-guide";
 import * as bananaLeaf from "@/content/blog/how-to-eat-on-a-banana-leaf";
 import * as chaiVsCoffee from "@/content/blog/chai-vs-coffee-caffeine-how-to-cut-back";
+import * as leaveTicket from "@/content/blog/gulf-annual-leave-air-ticket-explained";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -24,6 +25,7 @@ const CONTENT: Record<string, PostModule> = {
   "arabic-coffee-gahwa-etiquette-guide": gahwa,
   "how-to-eat-on-a-banana-leaf": bananaLeaf,
   "chai-vs-coffee-caffeine-how-to-cut-back": chaiVsCoffee,
+  "gulf-annual-leave-air-ticket-explained": leaveTicket,
 };
 
 export const Route = createFileRoute("/blog/$slug")({

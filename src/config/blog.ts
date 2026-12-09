@@ -14,6 +14,16 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "gulf-annual-leave-air-ticket-explained",
+    title: "Leave Ticket, Explained: Does Your Gulf Employer Have to Pay for Your Flight Home?",
+    description:
+      "Annual leave is the law in the UAE, Saudi Arabia and Qatar. The yearly ticket home usually isn't. What the labour laws say, the exit ticket, and 5 questions to ask HR.",
+    published: "2026-12-09",
+    ogImage: "/blog/og/gulf-annual-leave-air-ticket-explained.png",
+    kicker: "Leave season",
+    product: { slug: "leave-ticket", label: "See Leave Ticket" },
+  },
+  {
     slug: "chai-vs-coffee-caffeine-how-to-cut-back",
     title: "Chai vs Filter Coffee: How Much Caffeine Is in Your Cup (and How to Cut Back Without the Headache)",
     description:
