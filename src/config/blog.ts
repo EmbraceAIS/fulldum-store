@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "gulf-to-india-baggage-allowance-gift-suitcase",
+    title: "One Bag for Me, the Rest Is Gifts: Gulf to India Baggage Allowance and Packing Rules",
+    description:
+      "Flying home from the Gulf this December? How many kg your fare really includes, why the power bank must go in your hand bag, the cardboard box rules, and how to pack the gift suitcase.",
+    published: "2026-12-11",
+    ogImage: "/mockups/one-bag-for-me/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Leave season",
+    product: { slug: "one-bag-for-me", label: "See One Bag for Me" },
+  },
+  {
     slug: "gulf-annual-leave-air-ticket-explained",
     title: "Leave Ticket, Explained: Does Your Gulf Employer Have to Pay for Your Flight Home?",
     description:
