@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "digital-arrest-scam-call-what-to-do",
+    title: "Mummy Called. So Did 'the CBI': How to Spot a Digital Arrest Scam (and Teach Your Parents)",
+    description:
+      "There is no such thing as a digital arrest in Indian law. How the scam call works, the Ruko, Socho, Action lo rule, where to report it (1930, cybercrime.gov.in, Chakshu), and the five-minute talk to have with your parents.",
+    published: "2026-12-13",
+    ogImage: "/mockups/mummy-called/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Family group forward",
+    product: { slug: "mummy-called", label: "See Mummy Called" },
+  },
+  {
     slug: "gulf-to-india-baggage-allowance-gift-suitcase",
     title: "One Bag for Me, the Rest Is Gifts: Gulf to India Baggage Allowance and Packing Rules",
     description:

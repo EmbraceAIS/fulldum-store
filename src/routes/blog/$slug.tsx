@@ -13,6 +13,7 @@ import * as bananaLeaf from "@/content/blog/how-to-eat-on-a-banana-leaf";
 import * as chaiVsCoffee from "@/content/blog/chai-vs-coffee-caffeine-how-to-cut-back";
 import * as leaveTicket from "@/content/blog/gulf-annual-leave-air-ticket-explained";
 import * as giftSuitcase from "@/content/blog/gulf-to-india-baggage-allowance-gift-suitcase";
+import * as digitalArrest from "@/content/blog/digital-arrest-scam-call-what-to-do";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -28,6 +29,7 @@ const CONTENT: Record<string, PostModule> = {
   "chai-vs-coffee-caffeine-how-to-cut-back": chaiVsCoffee,
   "gulf-annual-leave-air-ticket-explained": leaveTicket,
   "gulf-to-india-baggage-allowance-gift-suitcase": giftSuitcase,
+  "digital-arrest-scam-call-what-to-do": digitalArrest,
 };
 
 export const Route = createFileRoute("/blog/$slug")({
