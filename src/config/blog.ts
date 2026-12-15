@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "margazhi-music-season-chennai-first-timer-guide",
+    title: "Margazhi Season in Chennai: A First-Timer's Guide to Kutcheris and Sabha Canteens",
+    description:
+      "Chennai's December music season, explained without the gyaan: 2026 dates, how a sabha day works, which concerts are free, canteen tips, kutcheri etiquette and a one-day plan.",
+    published: "2026-12-15",
+    ogImage: "/mockups/ammas-plate/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Desi December",
+    product: { slug: "ammas-plate", label: "See Amma's Plate" },
+  },
+  {
     slug: "digital-arrest-scam-call-what-to-do",
     title: "Mummy Called. So Did 'the CBI': How to Spot a Digital Arrest Scam (and Teach Your Parents)",
     description:

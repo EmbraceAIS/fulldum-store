@@ -14,6 +14,7 @@ import * as chaiVsCoffee from "@/content/blog/chai-vs-coffee-caffeine-how-to-cut
 import * as leaveTicket from "@/content/blog/gulf-annual-leave-air-ticket-explained";
 import * as giftSuitcase from "@/content/blog/gulf-to-india-baggage-allowance-gift-suitcase";
 import * as digitalArrest from "@/content/blog/digital-arrest-scam-call-what-to-do";
+import * as margazhi from "@/content/blog/margazhi-music-season-chennai-first-timer-guide";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -30,6 +31,7 @@ const CONTENT: Record<string, PostModule> = {
   "gulf-annual-leave-air-ticket-explained": leaveTicket,
   "gulf-to-india-baggage-allowance-gift-suitcase": giftSuitcase,
   "digital-arrest-scam-call-what-to-do": digitalArrest,
+  "margazhi-music-season-chennai-first-timer-guide": margazhi,
 };
 
 export const Route = createFileRoute("/blog/$slug")({
