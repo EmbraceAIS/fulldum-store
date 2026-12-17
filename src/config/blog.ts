@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "long-weekends-2027-india-leave-planner",
+    title: "Long Weekends 2027 in India: The Leave Planner (9 Days Off for 3 Leaves)",
+    description:
+      "Every 2027 holiday that lands on a weekend, the four free long weekends, the bridge days worth a leave, and the March plan that turns three leaves into nine days off.",
+    published: "2026-12-17",
+    ogImage: "/mockups/leave-ticket/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Leave season",
+    product: { slug: "leave-ticket", label: "See Leave Ticket" },
+  },
+  {
     slug: "margazhi-music-season-chennai-first-timer-guide",
     title: "Margazhi Season in Chennai: A First-Timer's Guide to Kutcheris and Sabha Canteens",
     description:
