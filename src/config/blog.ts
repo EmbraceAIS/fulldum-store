@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "december-night-out-cost-indian-metro-budget",
+    title: "The Real Cost of 'Let's Just Catch Up': Why a December Night Out in an Indian Metro Costs 3x What You Planned",
+    description:
+      "Dinner for ₹1,200 a head quietly becomes ₹3,600. Where a December catch-up night in an Indian metro goes: GST vs service charge, cover charges, surge cabs, split-bill drama, and how to budget.",
+    published: "2026-12-19",
+    ogImage: "/mockups/emi-pe-rave/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Desi December",
+    product: { slug: "emi-pe-rave", label: "See EMI Pe Rave" },
+  },
+  {
     slug: "long-weekends-2027-india-leave-planner",
     title: "Long Weekends 2027 in India: The Leave Planner (9 Days Off for 3 Leaves)",
     description:

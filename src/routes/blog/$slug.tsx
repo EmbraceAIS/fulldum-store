@@ -16,6 +16,7 @@ import * as giftSuitcase from "@/content/blog/gulf-to-india-baggage-allowance-gi
 import * as digitalArrest from "@/content/blog/digital-arrest-scam-call-what-to-do";
 import * as margazhi from "@/content/blog/margazhi-music-season-chennai-first-timer-guide";
 import * as longWeekends from "@/content/blog/long-weekends-2027-india-leave-planner";
+import * as decemberNightOut from "@/content/blog/december-night-out-cost-indian-metro-budget";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -34,6 +35,7 @@ const CONTENT: Record<string, PostModule> = {
   "digital-arrest-scam-call-what-to-do": digitalArrest,
   "margazhi-music-season-chennai-first-timer-guide": margazhi,
   "long-weekends-2027-india-leave-planner": longWeekends,
+  "december-night-out-cost-indian-metro-budget": decemberNightOut,
 };
 
 export const Route = createFileRoute("/blog/$slug")({
