@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "last-week-of-december-indian-office-survival-guide",
+    title: "The Last Week of December in an Indian Office: A Desi Survival Guide to 'Let's Circle Back in Jan'",
+    description:
+      "Between 22 and 31 December, Indian offices agree that nothing happens till January. Decode 'circle back in Jan', survive the 3 PM chai run, close loose ends before the 24th, write an OOO that stops pings, and check leave lapse rules.",
+    published: "2026-12-21",
+    ogImage: "/mockups/leave-ticket/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Desi December",
+    product: { slug: "leave-ticket", label: "See Leave Ticket" },
+  },
+  {
     slug: "december-night-out-cost-indian-metro-budget",
     title: "The Real Cost of 'Let's Just Catch Up': Why a December Night Out in an Indian Metro Costs 3x What You Planned",
     description:
