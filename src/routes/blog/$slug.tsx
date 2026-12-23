@@ -18,6 +18,7 @@ import * as margazhi from "@/content/blog/margazhi-music-season-chennai-first-ti
 import * as longWeekends from "@/content/blog/long-weekends-2027-india-leave-planner";
 import * as decemberNightOut from "@/content/blog/december-night-out-cost-indian-metro-budget";
 import * as lastWeekDecember from "@/content/blog/last-week-of-december-indian-office-survival-guide";
+import * as holidayGaming from "@/content/blog/holiday-gaming-mummy-called-come-downstairs";
 import { formatDate } from "./index";
 
 type PostModule = { Body: ComponentType; faq: { q: string; a: string }[] };
@@ -38,6 +39,7 @@ const CONTENT: Record<string, PostModule> = {
   "long-weekends-2027-india-leave-planner": longWeekends,
   "december-night-out-cost-indian-metro-budget": decemberNightOut,
   "last-week-of-december-indian-office-survival-guide": lastWeekDecember,
+  "holiday-gaming-mummy-called-come-downstairs": holidayGaming,
 };
 
 export const Route = createFileRoute("/blog/$slug")({

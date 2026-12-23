@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "holiday-gaming-mummy-called-come-downstairs",
+    title: "\"Beta, Neeche Aao!\": A Desi Holiday Gamer's Guide to Mummy Calling You Downstairs Mid-Match",
+    description:
+      "Holiday gaming at home, decoded: why 'come downstairs' always lands in the deciding round, a simple truce with your parents, how to warn your squad before you vanish, and fair turn rules for cousins sharing one screen.",
+    published: "2026-12-23",
+    ogImage: "/mockups/mummy-called/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "Desi December",
+    product: { slug: "mummy-called", label: "See Mummy Called" },
+  },
+  {
     slug: "last-week-of-december-indian-office-survival-guide",
     title: "The Last Week of December in an Indian Office: A Desi Survival Guide to 'Let's Circle Back in Jan'",
     description:
