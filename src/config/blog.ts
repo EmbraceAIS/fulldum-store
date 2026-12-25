@@ -14,6 +14,17 @@ export type BlogPost = {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "kal-se-pakka-new-year-resolutions",
+    title: "Kal Se Pakka: A Desi Guide to New Year Resolutions That Survive the First Week of January",
+    description:
+      "Why 'kal se pakka' is the national snooze button, how to shrink a New Year resolution into one small repeatable promise, and how to restart after a missed day without waiting for next January.",
+    published: "2026-12-25",
+    ogImage: "/mockups/caffeine-reset/mug.jpg",
+    ogImageSize: { width: 1024, height: 1024 },
+    kicker: "New Year",
+    product: { slug: "caffeine-reset", label: "See Caffeine Reset" },
+  },
+  {
     slug: "holiday-gaming-mummy-called-come-downstairs",
     title: "\"Beta, Neeche Aao!\": A Desi Holiday Gamer's Guide to Mummy Calling You Downstairs Mid-Match",
     description:
